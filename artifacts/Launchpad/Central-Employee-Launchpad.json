@@ -1,0 +1,147 @@
+{
+	"id": "96130f67-c9ca-4e79-b364-42675f686076",
+	"createdAt": "2026-03-25T13:41:27.000Z",
+	"createdBy": "admin",
+	"extUserRoles": [],
+	"extUserDepartments": [],
+	"catOrder": [
+		"f181d877-e6da-47fb-89d5-24225fb441e8",
+		"c88e3e37-3cfb-4951-bf61-0043b481a77a",
+		"add82c6c-2e21-4130-b27e-517e0d59c805",
+		"7975e319-d800-4332-8e7e-b17313fa03a9"
+	],
+	"layout": [],
+	"config": {
+		"showAccessibilityFocusIndicator": true,
+		"enableTopMenu": true,
+		"noSubmenuHover": true,
+		"pincodeTries": 5,
+		"pincodeLength": 4,
+		"pincodeKeyIterations": 40000,
+		"languages": [
+			"EN",
+			"ZF",
+			"FR",
+			"DE"
+		],
+		"locales": [
+			{
+				"ISOCODE": "DE",
+				"LOCALE": "de,de-DE",
+				"NAME": "German",
+				"FALLBACK": "DE"
+			},
+			{
+				"ISOCODE": "EN",
+				"LOCALE": "en,en-US",
+				"NAME": "English",
+				"FALLBACK": "EN"
+			},
+			{
+				"ISOCODE": "FR",
+				"LOCALE": "fr,fr-FR",
+				"NAME": "French",
+				"FALLBACK": "FR"
+			},
+			{
+				"ISOCODE": "ZF",
+				"LOCALE": "zf,zh-TW,zh-Hant,zh-Hant-TW",
+				"NAME": "Chinese (Traditional)",
+				"FALLBACK": "ZF"
+			}
+		],
+		"enhancement": "",
+		"agentIconSrc": "sap-icon://fab/42-group",
+		"agentText": "My launchpad Agent",
+		"loadAgentOnStart": true,
+		"defaultLanguage": "EN",
+		"fallbackLanguage": "EN"
+	},
+	"enhancement": [],
+	"iaSettings": {
+		"webMCP": false
+	},
+	"name": "Central-Employee-Launchpad",
+	"title": "Central Employee Launchpad",
+	"description": null,
+	"startApp": null,
+	"launchpadFooter": null,
+	"startWebApp": null,
+	"customLogo": null,
+	"launchpadApp": "",
+	"hideSidemenu": false,
+	"ui5Version": "",
+	"ui5Url": null,
+	"ui5Theme": "sap_horizon",
+	"header": null,
+	"customTheme": null,
+	"isExternal": false,
+	"emailPattern": null,
+	"loginApp": null,
+	"enableNotifications": false,
+	"firebaseProjectId": null,
+	"firebaseAppId": null,
+	"defaultLoginIDP": null,
+	"publicAccess": false,
+	"css": null,
+	"clientRequestTimeout": 120,
+	"limitWidth": false,
+	"searchBackgroundType": null,
+	"searchBackgroundColor": null,
+	"searchBackgroundShade": null,
+	"usedBackgroundType": null,
+	"usedBackgroundColor": null,
+	"usedBackgroundShade": null,
+	"searchEnableShadeCalc": null,
+	"usedEnableShadeCalc": null,
+	"enableTrace": false,
+	"ver": "26.12.09.1123",
+	"pwa_enable": false,
+	"pwa_title": null,
+	"pwa_customImageIos": null,
+	"pwa_customImageAndroidOld": null,
+	"pwa_customImageAndroidNew": null,
+	"pwa_desktopScreenshotWide": null,
+	"pwa_desktopScreenshotNarrow": null,
+	"pwa_displayMode": null,
+	"pwa_themeColor": null,
+	"layout_light": null,
+	"layout_dark": null,
+	"layout_preference": 0,
+	"pwa_backgroundColor": null,
+	"passwordResetEmail": null,
+	"activationCodeEmail": null,
+	"noSubmenuHover": false,
+	"package": "d01f8c28-9f51-4408-87da-19434e247c26",
+	"agentId": "dbe512be-8c39-4eac-b751-f55908350c05",
+	"enableIntelligentApps": false,
+	"iaAgentId": null,
+	"cat": [
+		{
+			"id": "f181d877-e6da-47fb-89d5-24225fb441e8",
+			"name": "HR Apps",
+			"title": "HR Apps",
+			"ver": "26.05.11.1010"
+		},
+		{
+			"id": "c88e3e37-3cfb-4951-bf61-0043b481a77a",
+			"name": "Admin Apps",
+			"title": "Admin Apps",
+			"ver": "26.03.25.1432"
+		},
+		{
+			"id": "add82c6c-2e21-4130-b27e-517e0d59c805",
+			"name": "Trip Management",
+			"title": "Trip Management",
+			"ver": "26.03.25.1433"
+		},
+		{
+			"id": "7975e319-d800-4332-8e7e-b17313fa03a9",
+			"name": "Sales Management App",
+			"title": "Sales Management App",
+			"ver": "26.03.25.1502"
+		}
+	],
+	"roles": [],
+	"i18n": []
+}

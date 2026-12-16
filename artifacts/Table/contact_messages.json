@@ -1,0 +1,62 @@
+{
+	"id": "3365a6f2-7d28-4f6b-844c-25a515a1bfab",
+	"createdAt": "2026-12-07T12:28:02.000Z",
+	"createdBy": "admin",
+	"fields": [
+		{
+			"id": "83e07f7b-14ba-42b4-8134-0a30627bd730",
+			"fieldName": "name",
+			"fieldType": "text",
+			"isUnique": false
+		},
+		{
+			"id": "64a65a99-4fec-4bff-b311-f349f9ebb5be",
+			"fieldName": "email",
+			"fieldType": "text",
+			"isUnique": false
+		},
+		{
+			"id": "734e8ea1-2c06-4e36-faba-8c146d8d7d96",
+			"fieldName": "topic",
+			"fieldType": "text",
+			"isUnique": false
+		},
+		{
+			"id": "075db6db-043a-48c0-9bf8-d714b3a0479e",
+			"fieldName": "message",
+			"fieldType": "text",
+			"isUnique": false
+		},
+		{
+			"id": "6098bc8e-7495-4e14-e7f3-8219419dae6b",
+			"fieldName": "handled",
+			"fieldType": "boolean",
+			"isUnique": false,
+			"default": false
+		}
+	],
+	"indices": [],
+	"foreignKeys": [],
+	"vectorStoreConfig": {},
+	"name": "contact_messages",
+	"description": null,
+	"ver": "26.12.08.1153",
+	"enableAudit": false,
+	"includeDataInPackage": false,
+	"package": "d01f8c28-9f51-4408-87da-19434e247c26",
+	"generationStrategy": "uuid",
+	"rolesRead": [
+		{
+			"id": "a189bfde-6317-4b9b-9c9e-4f68b635f438",
+			"name": "Contact-Read",
+			"ver": "26.12.07.1339"
+		}
+	],
+	"rolesWrite": [
+		{
+			"id": "a7a67098-748c-43a4-a2f5-f4aaa4286de5",
+			"name": "Contact-Write",
+			"ver": "26.12.07.1340"
+		}
+	]
+}

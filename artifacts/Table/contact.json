@@ -1,0 +1,50 @@
+{
+	"id": "9c56e2df-119b-4676-ab40-42583b3e5058",
+	"createdAt": "2026-08-19T10:38:05.000Z",
+	"createdBy": "admin",
+	"fields": [
+		{
+			"id": "a5972ff2-1f15-4663-813d-248ae710d8c5",
+			"fieldName": "name",
+			"fieldType": "text",
+			"isUnique": false
+		},
+		{
+			"id": "81e0a6d1-dcb7-4154-dabb-ae3de5656c04",
+			"fieldName": "age",
+			"fieldType": "integer",
+			"isUnique": false
+		},
+		{
+			"id": "2781c76d-e088-4d0e-e3a1-96e9201bd9b0",
+			"fieldName": "email",
+			"fieldType": "text",
+			"isUnique": false
+		},
+		{
+			"id": "b486e67e-cb81-4642-88f6-cd7c73af734c",
+			"fieldName": "address",
+			"fieldType": "text",
+			"isUnique": false
+		},
+		{
+			"id": "d3e3912c-d20c-436b-fa05-dc46cef3fdd8",
+			"fieldName": "phone_number",
+			"fieldType": "integer",
+			"isUnique": false,
+			"isNullable": true
+		}
+	],
+	"indices": [],
+	"foreignKeys": [],
+	"vectorStoreConfig": {},
+	"name": "contact",
+	"description": null,
+	"ver": "26.08.19.1324",
+	"enableAudit": false,
+	"includeDataInPackage": true,
+	"package": "d01f8c28-9f51-4408-87da-19434e247c26",
+	"generationStrategy": "uuid",
+	"rolesRead": [],
+	"rolesWrite": []
+}

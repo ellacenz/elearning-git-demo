@@ -1,0 +1,307 @@
+{
+	"id": "c1035f3a-7ce4-45ff-b354-212316d6d90a",
+	"createdAt": "2026-12-11T12:10:14.000Z",
+	"createdBy": "admin",
+	"graph": {
+		"nodes": [
+			{
+				"id": "Event_go20pjz",
+				"type": "start",
+				"position": {
+					"x": -158,
+					"y": 0
+				},
+				"data": {
+					"label": "Start"
+				}
+			},
+			{
+				"id": "Event_pkr0a2f",
+				"type": "end",
+				"position": {
+					"x": 1306.1056000700564,
+					"y": 223.50142972758883
+				},
+				"data": {
+					"label": "End"
+				}
+			},
+			{
+				"id": "Activity_tt6s93w",
+				"type": "runScript",
+				"position": {
+					"x": -22.48828125,
+					"y": -77.9296875
+				},
+				"data": {
+					"label": "Check request",
+					"hasMultipleIncomingWarning": false,
+					"scriptId": "ca3c0a4f-a4e5-4404-ae20-3d0c85d6410e"
+				}
+			},
+			{
+				"id": "Gateway_qg40rls",
+				"type": "exclusiveGateway",
+				"position": {
+					"x": 352.51171875,
+					"y": -54.9296875
+				},
+				"data": {
+					"label": "Approval needed?",
+					"hasMergeWarning": false,
+					"mergeWarning": null,
+					"changeCounter": 0,
+					"conditions": [
+						{
+							"id": "52aee92e-2642-4c66-a1d1-a43d4537daa1",
+							"label": "Manager approval",
+							"isExpression": false,
+							"builderData": [
+								{
+									"type": "atomic",
+									"id": "51690fde-90b5-433b-c02c-41c5d1f18e41",
+									"left": {
+										"kind": "taskOutput",
+										"name": "approval",
+										"path": "/Activity_tt6s93w"
+									},
+									"operator": "===",
+									"operatorValueType": "string",
+									"right": {
+										"kind": "value",
+										"name": "manager",
+										"valueType": "string"
+									},
+									"aggregator": "AND",
+									"operatorText": "is equal to"
+								}
+							],
+							"expression": "{= ${Outputs>/Activity_tt6s93w/approval} === 'manager'}",
+							"isDefault": false
+						},
+						{
+							"id": "64fcd6b0-4891-4c12-de72-8bffc230fa8a",
+							"label": "Auto-approve",
+							"isExpression": false,
+							"builderData": [
+								{
+									"type": "atomic",
+									"id": "a631a2d3-02f5-43a4-e61a-63401daf94c1",
+									"left": {
+										"kind": "taskOutput",
+										"name": "approval",
+										"path": "/Activity_tt6s93w"
+									},
+									"operator": "===",
+									"operatorValueType": "string",
+									"right": {
+										"kind": "value",
+										"name": "auto",
+										"valueType": "string"
+									},
+									"aggregator": "AND",
+									"operatorText": "is equal to"
+								}
+							],
+							"expression": "{= ${Outputs>/Activity_tt6s93w/approval} === 'auto'}",
+							"isDefault": true
+						}
+					]
+				}
+			},
+			{
+				"id": "Activity_d10sfhd",
+				"type": "userTask",
+				"position": {
+					"x": 834.4089781351212,
+					"y": -234.87736725716056
+				},
+				"data": {
+					"label": "Manager approval",
+					"hasMultipleIncomingWarning": false,
+					"title": "Approve equipment request",
+					"description": "Equipment of 500 EUR or more needs a manager's approval.",
+					"approverGroup": {
+						"roles": [
+							"bbe46ae7-1706-4393-a45e-a2ee2921ab32"
+						],
+						"users": []
+					},
+					"taskActions": [
+						{
+							"id": "2fa498ed-9b09-4c65-a6b6-4de172d3957f",
+							"title": "Approve",
+							"value": "approve"
+						},
+						{
+							"id": "cb95cdc2-dd69-4ed1-f798-49cf2eb1b072",
+							"title": "Reject",
+							"value": "reject"
+						}
+					],
+					"embeddedInfo": {
+						"id": "8049b642-6764-42d1-f873-c2a2d7156c95",
+						"type": "application",
+						"title": "",
+						"appInfo": {
+							"appName": "",
+							"startParams": ""
+						}
+					}
+				}
+			}
+		],
+		"edges": [
+			{
+				"id": "Flow_a8690fq",
+				"source": "Event_go20pjz",
+				"sourceHandle": "out-1",
+				"target": "Activity_tt6s93w",
+				"targetHandle": "in-1",
+				"data": {
+					"isRouteAbove": false
+				}
+			},
+			{
+				"id": "Flow_orkqx54",
+				"source": "Activity_tt6s93w",
+				"sourceHandle": "out-1",
+				"target": "Gateway_qg40rls",
+				"targetHandle": "in-1",
+				"data": {
+					"isRouteAbove": false
+				}
+			},
+			{
+				"id": "Flow_55x5pee",
+				"source": "Gateway_qg40rls",
+				"sourceHandle": "52aee92e-2642-4c66-a1d1-a43d4537daa1",
+				"target": "Activity_d10sfhd",
+				"targetHandle": "in-1",
+				"data": {
+					"isRouteAbove": false
+				}
+			},
+			{
+				"id": "Flow_1nj7q3c",
+				"source": "Gateway_qg40rls",
+				"sourceHandle": "64fcd6b0-4891-4c12-de72-8bffc230fa8a",
+				"target": "Event_pkr0a2f",
+				"targetHandle": "in-1",
+				"data": {
+					"isRouteAbove": false
+				}
+			},
+			{
+				"id": "Flow_6u3on6u",
+				"source": "Activity_d10sfhd",
+				"sourceHandle": "out-1",
+				"target": "Event_pkr0a2f",
+				"targetHandle": "in-1",
+				"data": {
+					"isRouteAbove": false
+				}
+			}
+		]
+	},
+	"interface": [
+		{
+			"id": "175f3454-6cd3-4578-a4ff-9e12d192bad0",
+			"name": "employeeName",
+			"parent": "6ed070c7-eb89-48b2-c70a-9cd5b787548b",
+			"objectType": "string",
+			"required": true
+		},
+		{
+			"id": "26bf92fb-bbd0-46d2-f0bc-35e6342d9d1f",
+			"name": "item",
+			"parent": "6ed070c7-eb89-48b2-c70a-9cd5b787548b",
+			"objectType": "string",
+			"required": true
+		},
+		{
+			"id": "dcfd8be5-0423-472e-f904-3785caaaa568",
+			"name": "price",
+			"parent": "6ed070c7-eb89-48b2-c70a-9cd5b787548b",
+			"objectType": "number",
+			"required": true
+		},
+		{
+			"id": "6ed070c7-eb89-48b2-c70a-9cd5b787548b",
+			"name": "request",
+			"parent": "",
+			"objectType": "object",
+			"objectName": "request"
+		},
+		{
+			"id": "6e200fa1-5f29-480f-c71e-4fa3e1291913",
+			"parent": "",
+			"name": "approverDecision",
+			"objectType": "string",
+			"description": "",
+			"required": false,
+			"value": "",
+			"minLength": "",
+			"maxLength": "",
+			"default": "",
+			"example": "",
+			"sourceNodeId": "Activity_d10sfhd",
+			"generated": true
+		},
+		{
+			"id": "e5a794cd-ca9e-4f04-98ba-e7bb363a5d7b",
+			"parent": "",
+			"name": "approval",
+			"objectType": "string",
+			"description": "",
+			"required": false,
+			"value": "",
+			"minLength": "",
+			"maxLength": "",
+			"default": "",
+			"example": "",
+			"sourceNodeId": "Activity_tt6s93w",
+			"generated": true
+		},
+		{
+			"id": "6bbbf25b-5e47-498c-9933-eeb1b444fbd4",
+			"parent": "",
+			"name": "price",
+			"objectType": "number",
+			"description": "",
+			"required": false,
+			"value": "",
+			"minLength": "",
+			"maxLength": "",
+			"default": "",
+			"example": "",
+			"sourceNodeId": "Activity_tt6s93w",
+			"generated": true
+		},
+		{
+			"id": "e5a794cd-ca9e-4f04-98ba-e7bb363a5d7b",
+			"parent": "",
+			"name": "approval",
+			"objectType": "string",
+			"description": "",
+			"required": false,
+			"value": "",
+			"minLength": "",
+			"maxLength": "",
+			"default": "",
+			"example": "",
+			"sourceNodeId": "Activity_tt6s93w"
+		}
+	],
+	"testdata": {
+		"children": []
+	},
+	"name": "equipment_request",
+	"ver": "26.12.11.1343",
+	"description": null,
+	"cleanupOnSuccess": true,
+	"archived": false,
+	"package": "d01f8c28-9f51-4408-87da-19434e247c26",
+	"allowPublicRun": false,
+	"roles": []
+}

@@ -1,0 +1,355 @@
+{
+	"id": "5cf6dcc5-3472-4e66-a0c8-081992203e76",
+	"createdAt": "2026-12-07T13:09:38.000Z",
+	"createdBy": "admin",
+	"auth": [],
+	"endpoints": [],
+	"paths": [
+		{
+			"id": "e76df8c2-db29-4e17-914e-a046afc4d7bc",
+			"path": "/contact_messages",
+			"method": "GET",
+			"headers": [],
+			"parameters": [
+				{
+					"name": "where",
+					"description": [
+						"==OBJECT STRING==",
+						"{ \"fieldName\": \"value\"}  or { \"fieldName\": \"Not(value)\"} or { \"fieldName\": \"Between(1,10)\"}",
+						"            or {fieldName: In([\"value1\", \"value2\"])}",
+						"            Other operators - LessThan(value), LessThanOrEqual(value), MoreThan(value), MoreThanOrEqual(value), Like(value), Any(value), IsNull(value), Raw(value)"
+					]
+				},
+				{
+					"name": "select",
+					"description": "fieldName1, fieldname2, fieldName3"
+				},
+				{
+					"name": "take",
+					"description": "Limit (paginated) - max number of entities that should be taken"
+				},
+				{
+					"name": "skip",
+					"description": "Offset (paginated) from where entities should be taken"
+				},
+				{
+					"name": "order",
+					"description": "{\"fieldName1\": \"ASC\", \"fieldName2\": \"DESC\"}"
+				}
+			],
+			"content": [],
+			"responses": [
+				{
+					"status": "200",
+					"headers": [],
+					"content": [
+						{
+							"objectType": "array",
+							"name": "contact_messages"
+						}
+					]
+				},
+				{
+					"status": "400",
+					"headers": [],
+					"content": [
+						{
+							"objectType": "object",
+							"name": "Error"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "bf39b930-9ae6-4629-90f3-43a09c8cc990",
+			"path": "/contact_messages",
+			"method": "PUT",
+			"headers": [],
+			"parameters": [],
+			"content": [
+				{
+					"objectTyoe": "array",
+					"name": "contact_messages"
+				}
+			],
+			"responses": [
+				{
+					"status": "200",
+					"headers": [],
+					"content": [
+						{
+							"objectType": "array",
+							"name": "contact_messages"
+						}
+					]
+				},
+				{
+					"status": "400",
+					"headers": [],
+					"content": [
+						{
+							"objectType": "object",
+							"name": "Error"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "d7b4b231-04b6-4b25-95cd-2dc0a19660a4",
+			"path": "/contact_messages",
+			"method": "POST",
+			"headers": [],
+			"parameters": [
+				{
+					"name": "where",
+					"example": [
+						"==OBJECT STRING==",
+						"{ \"fieldName\": \"value\"}  or { \"fieldName\": \"Not(value)\"} or { \"fieldName\": \"Between(1,10)\"}",
+						"            or {fieldName: In([\"value1\", \"value2\"])}",
+						"            Other operators - LessThan(value), LessThanOrEqual(value), MoreThan(value), MoreThanOrEqual(value), Like(value), Any(value), IsNull(value), Raw(value)"
+					]
+				}
+			],
+			"content": [
+				{
+					"objectTyoe": "array",
+					"name": "contact_messages"
+				}
+			],
+			"responses": [
+				{
+					"status": "200",
+					"headers": [],
+					"content": [
+						{
+							"objectType": "array",
+							"name": "contact_messages"
+						}
+					]
+				},
+				{
+					"status": "400",
+					"headers": [],
+					"content": [
+						{
+							"objectType": "object",
+							"name": "Error"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "aefbf41c-ed4c-415a-85b5-9a794dfcc711",
+			"path": "/contact_messages",
+			"method": "DELETE",
+			"headers": [],
+			"parameters": [
+				{
+					"name": "where",
+					"example": [
+						"==OBJECT STRING==",
+						"{ \"fieldName\": \"value\"}  or { \"fieldName\": \"Not(value)\"} or { \"fieldName\": \"Between(1,10)\"}",
+						"            or {fieldName: In([\"value1\", \"value2\"])}",
+						"            Other operators - LessThan(value), LessThanOrEqual(value), MoreThan(value), MoreThanOrEqual(value), Like(value), Any(value), IsNull(value), Raw(value)"
+					]
+				}
+			],
+			"content": [],
+			"responses": [
+				{
+					"status": "200",
+					"headers": [],
+					"content": [
+						{
+							"objectType": "array",
+							"name": "contact_messages"
+						}
+					]
+				},
+				{
+					"status": "400",
+					"headers": [],
+					"content": [
+						{
+							"objectType": "object",
+							"name": "Error"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": "a9620ec2-365d-45ac-8174-575fbcb17daa",
+			"path": "/contact_messages/count",
+			"method": "GET",
+			"headers": [],
+			"parameters": [
+				{
+					"name": "where",
+					"description": [
+						"==OBJECT STRING==",
+						"{ \"fieldName\": \"value\"}  or { \"fieldName\": \"Not(value)\"} or { \"fieldName\": \"Between(1,10)\"}",
+						"            or {fieldName: In([\"value1\", \"value2\"])}",
+						"            Other operators - LessThan(value), LessThanOrEqual(value), MoreThan(value), MoreThanOrEqual(value), Like(value), Any(value), IsNull(value), Raw(value)"
+					]
+				}
+			],
+			"content": [],
+			"responses": [
+				{
+					"status": "200",
+					"headers": [],
+					"content": [
+						{
+							"objectType": "object",
+							"name": "count"
+						}
+					]
+				},
+				{
+					"status": "400",
+					"headers": [],
+					"content": [
+						{
+							"objectType": "object",
+							"name": "Error"
+						}
+					]
+				}
+			]
+		}
+	],
+	"definitions": [
+		{
+			"id": "50264786-fc08-4a81-ae23-4bb4b0a63b44",
+			"name": "contact_messages",
+			"properties": [
+				{
+					"id": "5990defd-9917-4e3b-bf5e-ecdb26d4dec6",
+					"parent": "",
+					"name": "id",
+					"description": "Unique record ID",
+					"objectType": "string"
+				},
+				{
+					"id": "35ff7ce3-c27c-4068-a878-76b48fd815a1",
+					"parent": "",
+					"name": "name",
+					"objectType": "string"
+				},
+				{
+					"id": "50772f1b-f7c5-4cef-aace-afc1ee59ec9e",
+					"parent": "",
+					"name": "email",
+					"objectType": "string"
+				},
+				{
+					"id": "acb3a90f-3188-4fbd-9d67-ff084153efe5",
+					"parent": "",
+					"name": "topic",
+					"objectType": "string"
+				},
+				{
+					"id": "fd1bd6b7-0223-4f4d-bd68-1b6daa433586",
+					"parent": "",
+					"name": "message",
+					"objectType": "string"
+				},
+				{
+					"id": "40b7f425-a3eb-4fc9-8e87-b8ee10949a6e",
+					"parent": "",
+					"name": "handled",
+					"default": false,
+					"objectType": "boolean"
+				},
+				{
+					"id": "f2fe74ad-c2fb-4ca4-8cf6-ecae5503fbd1",
+					"parent": "",
+					"name": "createdAt",
+					"description": "Date when record was created",
+					"objectType": "number"
+				},
+				{
+					"id": "368a4937-846a-4163-b487-1dec4c798be0",
+					"parent": "",
+					"name": "createdBy",
+					"description": "Created by",
+					"objectType": "string"
+				},
+				{
+					"id": "ceb2dad6-0f45-4ccc-963b-72274d55b8b7",
+					"parent": "",
+					"name": "updatedAt",
+					"description": "Date when record was updated",
+					"objectType": "number"
+				},
+				{
+					"id": "9dcd2596-3d75-4be4-8072-e9394cf94ec1",
+					"parent": "",
+					"name": "updatedBy",
+					"description": "Updated by",
+					"objectType": "string"
+				}
+			]
+		},
+		{
+			"id": "74fc5435-cf74-4b7c-8790-8a2cb45a9531",
+			"name": "Error",
+			"properties": [
+				{
+					"id": "4f1887a3-1478-4661-91fb-fbd1fd895708",
+					"parent": "",
+					"name": "status",
+					"objectType": "string"
+				},
+				{
+					"id": "a2bdd031-9a73-40f4-a4dd-1282a559ac15",
+					"parent": "",
+					"name": "message",
+					"objectType": "string"
+				}
+			]
+		},
+		{
+			"id": "ae2e4fa0-5129-452a-9840-9f1ccd6fa193",
+			"name": "count",
+			"properties": [
+				{
+					"id": "a3a48bdd-9134-472c-bcf0-8bce6a14c637",
+					"parent": "",
+					"name": "count",
+					"objectType": "number"
+				}
+			]
+		}
+	],
+	"documentation": [],
+	"name": "contact_messages",
+	"endpoint": "/api/entity",
+	"ver": "26.12.07.1409",
+	"version": null,
+	"description": null,
+	"mediaType": "application/json",
+	"securitySchemes": null,
+	"swaggerURI": null,
+	"swaggerSystem": null,
+	"apiType": "table",
+	"about": null,
+	"enableProxy": false,
+	"forwardProxy": null,
+	"restrictAccess": false,
+	"enableTrace": false,
+	"enableIDE": true,
+	"enableScriptEditor": false,
+	"internalAPI": false,
+	"isPublic": false,
+	"tlsAllowUntrusted": false,
+	"useOwnProcess": false,
+	"package": "d01f8c28-9f51-4408-87da-19434e247c26",
+	"apiGroup": null,
+	"apiFormat": 0,
+	"roles": []
+}

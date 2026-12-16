@@ -1,0 +1,239 @@
+{
+	"id": "d01f8c28-9f51-4408-87da-19434e247c26",
+	"createdAt": "2026-03-25T12:34:34.000Z",
+	"createdBy": "admin",
+	"git": {
+		"remote": "https://github.com/ellacenz/elearning-git-demo.git",
+		"branch": "master"
+	},
+	"name": "Neptune DXP Training ",
+	"description": null,
+	"ver": "26.12.16.0956",
+	"enableCICD": true,
+	"internalReadOnly": false,
+	"oeVersion": null,
+	"excludeTemplateFiles": false,
+	"roles": [],
+	"apps": [],
+	"api": [
+		{
+			"id": "5cf6dcc5-3472-4e66-a0c8-081992203e76",
+			"name": "contact_messages",
+			"description": null,
+			"apiGroup": null
+		}
+	],
+	"odataSource": [],
+	"odataMock": [],
+	"dictionary": [
+		{
+			"id": "9c56e2df-119b-4676-ab40-42583b3e5058",
+			"name": "contact",
+			"description": null
+		},
+		{
+			"id": "3365a6f2-7d28-4f6b-844c-25a515a1bfab",
+			"name": "contact_messages",
+			"description": null
+		}
+	],
+	"jsclass": [],
+	"jsscript_group": [],
+	"theme": [],
+	"theme_generator": [],
+	"pdf": [],
+	"rulesengine": [],
+	"reports": [],
+	"api_authentication": [],
+	"api_group": [],
+	"tile": [
+		{
+			"id": "8e28d024-c1f0-4cfc-8124-b461896a3d69",
+			"description": null,
+			"name": "Expense Manager"
+		},
+		{
+			"id": "6bd6c128-7165-4dd2-8c2d-c6827a22f369",
+			"description": null,
+			"name": "Employee shifts"
+		},
+		{
+			"id": "640c5d84-76ce-467c-9235-ff49a5d327dc",
+			"description": null,
+			"name": "Manage Employees"
+		},
+		{
+			"id": "5c537cd7-bdf4-4d27-9da8-19b70abe0598",
+			"description": null,
+			"name": "Sales Order - Default"
+		},
+		{
+			"id": "55c36228-4561-4f4d-a5bc-aa0722c12e70",
+			"description": null,
+			"name": "Expense App"
+		},
+		{
+			"id": "49589ed5-7fee-4302-b19f-7ea84def2690",
+			"description": "Send us a question or feedback",
+			"name": "contact_us_tile"
+		},
+		{
+			"id": "1a584e42-e1c8-40ad-b7ba-8a8ccf600884",
+			"description": null,
+			"name": "Manage Sale Orders"
+		}
+	],
+	"tile_layout": [],
+	"category": [
+		{
+			"id": "f181d877-e6da-47fb-89d5-24225fb441e8",
+			"description": null,
+			"name": "HR Apps"
+		},
+		{
+			"id": "c88e3e37-3cfb-4951-bf61-0043b481a77a",
+			"description": null,
+			"name": "Admin Apps"
+		},
+		{
+			"id": "add82c6c-2e21-4130-b27e-517e0d59c805",
+			"description": null,
+			"name": "Trip Management"
+		},
+		{
+			"id": "7975e319-d800-4332-8e7e-b17313fa03a9",
+			"description": null,
+			"name": "Sales Management App"
+		},
+		{
+			"id": "29bb03e1-5b9b-476b-9057-0ca72e03f445",
+			"description": null,
+			"name": "Sales Analytics"
+		},
+		{
+			"id": "1be247f7-ee96-4e82-9c3f-cd234296c435",
+			"description": null,
+			"name": "support_group"
+		}
+	],
+	"tilegroup_layout": [],
+	"launchpad": [
+		{
+			"id": "96130f67-c9ca-4e79-b364-42675f686076",
+			"name": "Central-Employee-Launchpad",
+			"description": null
+		},
+		{
+			"id": "92c3e5a1-476f-4f7a-9457-2a99c00f2705",
+			"name": "my_launchpad",
+			"description": null
+		},
+		{
+			"id": "239f7401-0837-45e1-91f8-32ec75279722",
+			"name": "Sales-Order-Launchpad",
+			"description": null
+		}
+	],
+	"launchpad_layout": [
+		{
+			"id": "8e499a4a-6814-43d3-a6fd-de260b7ddc01",
+			"NAME": "employee-portal-layout-light",
+			"DESCR": null
+		}
+	],
+	"certificates": [],
+	"role": [],
+	"systems": [],
+	"doc": [],
+	"wf_notifications": [],
+	"department": [],
+	"script_scheduler": [],
+	"wf_definition": [],
+	"connector": [],
+	"i18n": [],
+	"events": [],
+	"code_snippets": [],
+	"wf_determination": [],
+	"wf_taskaction": [],
+	"theme_ui5": [],
+	"webapp": [],
+	"ui5_control": [],
+	"ai_agent": [],
+	"ai_model": [],
+	"ai_prompt": [],
+	"ai_tool": [],
+	"ai_guardrail": [],
+	"sap_data_source": [],
+	"path_rewrite": [],
+	"font": [],
+	"vault": [],
+	"workflow": [
+		{
+			"id": "c1035f3a-7ce4-45ff-b354-212316d6d90a",
+			"name": "equipment_request",
+			"description": null
+		}
+	],
+	"workflow_logs": [
+		{
+			"id": "01b7b84e-7f49-488f-ac17-bc99bb4e8e2a",
+			"inputs": null,
+			"outputs": null,
+			"processFlowId": "c1035f3a-7ce4-45ff-b354-212316d6d90a",
+			"processFlowName": "equipment_request",
+			"executionId": "7a24433c-a2e8-48fa-aae7-64ad93e5a14d",
+			"executionStatus": "running",
+			"activityId": null,
+			"activityStatus": "pending",
+			"message": "Starting workflow"
+		},
+		{
+			"id": "09448580-bd76-4c9c-b089-5cf8664d9930",
+			"inputs": null,
+			"outputs": null,
+			"processFlowId": "c1035f3a-7ce4-45ff-b354-212316d6d90a",
+			"processFlowName": "equipment_request",
+			"executionId": "1252bb94-b285-4f31-9d40-cf296073f624",
+			"executionStatus": "running",
+			"activityId": null,
+			"activityStatus": "pending",
+			"message": "Starting workflow"
+		},
+		{
+			"id": "dbd8b957-317c-408a-aa02-640c18d28e94",
+			"inputs": null,
+			"outputs": null,
+			"processFlowId": "c1035f3a-7ce4-45ff-b354-212316d6d90a",
+			"processFlowName": "equipment_request",
+			"executionId": "9f4cb9d9-e5d4-4354-aaa5-e2639a643d40",
+			"executionStatus": "running",
+			"activityId": null,
+			"activityStatus": "pending",
+			"message": "Starting workflow"
+		},
+		{
+			"id": "2519eb8b-cc5e-42d5-8522-03126e582364",
+			"inputs": null,
+			"outputs": null,
+			"processFlowId": "c1035f3a-7ce4-45ff-b354-212316d6d90a",
+			"processFlowName": "equipment_request",
+			"executionId": "c2611c5f-6e91-4fd1-aa57-0165da767b6d",
+			"executionStatus": "running",
+			"activityId": null,
+			"activityStatus": "pending",
+			"message": "Starting workflow"
+		},
+		{
+			"id": "7f631ce0-de60-4d7d-9813-8774ac970ba1",
+			"inputs": null,
+			"outputs": null,
+			"processFlowId": "c1035f3a-7ce4-45ff-b354-212316d6d90a",
+			"processFlowName": "equipment_request",
+			"executionId": "bcf72fc1-1881-4ca7-8600-2c919b77740a",
+			"executionStatus": "running",
+			"activityId": null,
+			"activityStatus": "pending",
+			"message": "Starting workflow"
+		}
+	]
+}
